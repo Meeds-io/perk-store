@@ -51,6 +51,9 @@ Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.
         <as>WalletCommon</as>
       </depends>
       <depends>
+        <module>Web3</module>
+      </depends>
+      <depends>
         <module>vue</module>
       </depends>
       <depends>
